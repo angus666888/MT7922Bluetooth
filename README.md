@@ -14,3 +14,10 @@ A disruptive Bluetooth driver.
 #作者保有全部权利，如需反编译修改，请向作者申请。
 
 讨论交流群：qq：708393964
+
+
+支持的芯片
+
+Personality 名称	十六进制 (VID:PID)	idVendor (十进制)	idProduct (十进制)
+MT7922 Bluetooth firmware (0489:e0e2)	0489:e0e2	1161	57570
+MT7922 Bluetooth firmware (0e8d:c616)	0e8d:c616	3725	50710
