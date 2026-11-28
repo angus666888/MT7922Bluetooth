@@ -23,5 +23,7 @@ A disruptive Bluetooth driver.
 支持的芯片
 
 (VID:PID)
+
 (0489:e0e2)
+
 (0e8d:c616)	
