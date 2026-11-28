@@ -1,7 +1,7 @@
 # MT7922Bluetooth
 A disruptive Bluetooth driver.
 
-#驱动将蓝牙仿冒成BCM_20703A1蓝牙
+##驱动将蓝牙仿冒成BCM_20703A1蓝牙
 
 ！！！无需Bluetoolfixup
 
@@ -15,7 +15,7 @@ A disruptive Bluetooth driver.
 
 不使用lilu等
 
-#作者保有全部权利，如需反编译修改，请向作者申请。
+##作者保有全部权利，如需反编译修改，请向作者申请。
 
 讨论交流群：qq：708393964
 
