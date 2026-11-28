@@ -7,9 +7,12 @@ A disruptive Bluetooth driver.
 
 ！！！无需patch bluetoothd和airportd等，实现纯原生苹果蓝牙所有功能
 
+！！！！！！！！独立驱动，无需任何附加，除了你要把usb定制好！！！！！！！
+
 ！！！支持隔空投送至该Mac
 
 仅参考linux mt蓝牙，在此致谢
+不使用lilu等
 
 #作者保有全部权利，如需反编译修改，请向作者申请。
 
