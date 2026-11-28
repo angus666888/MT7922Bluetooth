@@ -1,2 +1,14 @@
 # MT7922Bluetooth
 A disruptive Bluetooth driver.
+
+#驱动将蓝牙仿冒成BCM_20703A1蓝牙
+
+！！！无需Bluetoolfixup
+
+！！！无需patch bluetoothd和airportd等，实现纯原生苹果蓝牙所有功能
+
+！！！支持隔空投送至该Mac
+
+#作者保有全部权利，如需反编译修改，请向作者申请。
+
+讨论交流群：qq：2308126939
