@@ -1,7 +1,9 @@
 # MT7922Bluetooth
 A disruptive Bluetooth driver.
 
-##驱动将蓝牙仿冒成BCM_20703A1蓝牙
+MTK全系列通用KEXT在：https://github.com/angus666888/MTKallBluetooth.git
+
+##本驱动将蓝牙仿冒成BCM_20703A1蓝牙
 
 ！！！无需Bluetoolfixup
 
