@@ -2,7 +2,9 @@
 A disruptive Bluetooth driver.
 
 MTK全系列通用KEXT在：https://github.com/angus666888/MTKallBluetooth.git
+
 intel测试版本（未经测试）：https://github.com/angus666888/IntelAllBluetooth.git
+
 ##本驱动将蓝牙仿冒成BCM_20703A1蓝牙
 
 ！！！无需Bluetoolfixup
