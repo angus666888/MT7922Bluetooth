@@ -9,6 +9,8 @@
 
 **蓝牙总览与指南**：[Bluetooth-guide](https://github.com/angus666888/Bluetooth-guide.git)
 
+日用顺手把 Info.plist 里的 MT7922BluetoothBcmTraceAllVsc 关成 false 省点日志
+
 ---
 
 ## 核心特性
