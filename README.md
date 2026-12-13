@@ -2,6 +2,9 @@
 
 > **A disruptive Bluetooth driver for macOS.**
 
+> [!WARNING]
+ **注意**：MT7922/7902等等等系列蓝牙公用2.4G射频，如果wifi没做好适配热重启安装本驱动可能导致第一次开机panic之类的，**重启**后解决。
+
 [![Platform](https://img.shields.io/badge/Platform-macOS-black?logo=apple)](https://github.com/angus666888/Bluetooth-guide)
 [![Standalone](https://img.shields.io/badge/Dependency-Standalone%20(No%20Lilu)-brightgreen)](#核心特性)
 [![Emulation](https://img.shields.io/badge/Emulation-BCM__20703A1-blue)](#核心特性)
@@ -25,8 +28,7 @@
 > **唯一前提**：加载本驱动前，请确保已正确完成本机的 **USB 定制**。除此以外无需任何额外配置。
 
 
-> [!WARNING]
-> **注意**：MT7922/7902等等等系列蓝牙公用2.4G射频，如果wifi没做好适配热重启安装本驱动可能导致第一次开机panic之类的，**重启**后解决。
+
 ---
 
 ## 支持的硬件列表
